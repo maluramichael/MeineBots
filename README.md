@@ -3,6 +3,7 @@
 <!-- links:start -->
 [![Support me on Ko-fi](https://malura.de/assets/badge/kofi.svg)](https://malura.de/go/kofi?ref=MeineBots)
 [![Check out my page](https://malura.de/assets/badge/malura.svg)](https://malura.de/go/site?ref=MeineBots)
+[![Join the Discord](https://malura.de/assets/badge/discord.svg)](https://malura.de/go/discord?ref=MeineBots)
 <!-- links:end -->
 
 Ein schlankes World-of-Warcraft-3.3.5a-Addon zum Verwalten von **Playerbots** — eine
@@ -67,6 +68,8 @@ Vendor/Reparieren, Bot-Rechtsklick, Altbots holen/entlassen, Flotte neu würfeln
 - `MeineBots.toc` — Addon-Manifest
 - `Comm.lua` — Bridge-Protokoll (MBOT), Kommando-Helfer, Event-Bus
 - `UI.lua` — Fenster, Liste, Detail, Verwaltung, Kontextmenüs, `/mb`
+
+Bugs, questions, ideas: come to the [Discord](https://malura.de/go/discord?ref=MeineBots).
 
 ## Lizenz
 
